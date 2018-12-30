@@ -1,1 +1,1 @@
-Welcome to the gomemcache wiki! By: MOHAMMED ISRAIL
+Welcome to the gomemcache wiki! By: @sameerphad72
